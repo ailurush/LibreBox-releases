@@ -1,2 +1,17 @@
 # LibreBox-releases
+
 LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공개
+
+## LibreBox (이북리더 앱, Android)
+
+- 최신: [librebox-v1.0.4](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.4)
+- 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
+
+| 버전 | 날짜 | 바뀐 것 |
+|---|---|---|
+| [1.0.4](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.4) | 2026-12-04 | 앱 안 [받아서 설치] 오류 고침 — 1.0.2·1.0.3은 이 버전을 직접 설치 |
+| [1.0.3](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.3) | 2026-12-04 | 뷰어 밀어서 쪽 넘기기(기본 꺼짐, 방향 반대로 선택) |
+| [1.0.2](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.2) | 2026-12-04 | 앱 안 업데이트(하루 한 번 확인, SHA-256 확인 뒤 설치 화면) |
+| [1.0.1](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.1) | 2026-12-04 | 첫 공개 배포 — 라이브러리·앱 안 뷰어·메타데이터 편집/검색·FTP 받기·파일 탐색기·PC 연동(USB) |
+
+자세한 내용은 각 버전의 Release 페이지를 보세요.
