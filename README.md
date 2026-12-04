@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.9](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.9)
+- 최신: [librebox-v1.0.10](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.10)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.10](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.10) | 2026-12-04 | 시작 안내(7쪽)와 설정 마법사(9쪽, 뷰어 미리 보기) — 처음 한 번, 설정에서 다시 열기 |
 | [1.0.9](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.9) | 2026-12-04 | 라이브러리 위 막대 개편 — 이름 메뉴(시리즈·저자·태그·형식), 필터 창(정렬·진행도·레이아웃), 저자순 |
 | [1.0.8](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.8) | 2026-12-04 | FTP 화면 개편(아이콘 한 줄·폴더째 받기·숨김 파일 설정), 앱 열 때 PC 연동 오류 고침 |
 | [1.0.7](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.7) | 2026-12-04 | 앱 안 업데이트 안내 개선(진행 막대로 내림, 설치 전 안내·[설치 시작]), 화면 아래에 앱 버전 |
