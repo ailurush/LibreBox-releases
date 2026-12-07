@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.19](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.19)
+- 최신: [librebox-v1.0.20](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.20)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.20](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.20) | 2026-12-07 | 블루투스 리모컨·키보드 키 배정(아무 버튼이나 눌러 다음 쪽·이전 쪽·메뉴에) |
 | [1.0.19](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.19) | 2026-12-07 | 독서 통계(서랍 '독서 통계' — 읽은 시간·이어 읽은 날·책별), 예상 독서 종료시간(남은 시간) |
 | [1.0.18](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.18) | 2026-12-07 | 책 열기 빠르게(같은 쪽 두 번 만들기 없앰, 미리 준비), 여는 중 안내는 작은 상자로 |
 | [1.0.17](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.17) | 2026-12-07 | 파일 탐색기에서 지금 폴더 아래 파일을 이름으로 찾기 |
