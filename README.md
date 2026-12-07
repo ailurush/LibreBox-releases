@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.16](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.16)
+- 최신: [librebox-v1.0.17](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.17)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.17](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.17) | 2026-12-07 | 파일 탐색기에서 지금 폴더 아래 파일을 이름으로 찾기 |
 | [1.0.16](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.16) | 2026-12-07 | 설정 위 탭 단추를 작게, 4·3 두 줄로 |
 | [1.0.15](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.15) | 2026-12-07 | 뷰어 전체 화면에서 알림을 연 뒤 상태 표시줄이 남는 현상 고침(루나) |
 | [1.0.14](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.14) | 2026-12-07 | 뷰어 '↩ 돌아가기'·시리즈 다음 권 이어 보기, 탐색기 즐겨찾기·홈 폴더, 휴지통 안전성 |
