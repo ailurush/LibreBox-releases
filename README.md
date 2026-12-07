@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.23](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.23)
+- 최신: [librebox-v1.0.24](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.24)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.24](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.24) | 2026-12-07 | 잔상 지우기(어두운 쪽을 넘길 때 화면을 잠깐 검게, 처음 끔) |
 | [1.0.23](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.23) | 2026-12-07 | 만화·PDF 양면 나누기, 대비 4단계·감마 3단계 |
 | [1.0.22](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.22) | 2026-12-07 | TXT 목차(장 제목 줄을 찾아 [목차]·상태 줄 장 제목) |
 | [1.0.21](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.21) | 2026-12-07 | 자동 쪽 넘김(간격 5~120초, 넘기기 3초 전 아래 선이 줄어듦) |
