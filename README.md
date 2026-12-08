@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.29](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.29)
+- 최신: [librebox-v1.0.30](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.30)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.30](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.30) | 2026-12-09 | 앱이 꺼졌다 켜져 읽던 책을 바로 열 때도 전체 화면 |
 | [1.0.29](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.29) | 2026-12-09 | 안정성 — 독서 기록 동시 쓰기 잠금, FTP '가져오는 중' 안내가 가끔 안 뜨던 것 |
 | [1.0.28](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.28) | 2026-12-09 | 안정성 — 다른 앱이 다시 시작·화면 켜 두기를 부를 수 없게, 연동 설정 값 검사 |
 | [1.0.27](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.27) | 2026-12-08 | '다른 앱으로 열기' 기능 없앰 |
