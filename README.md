@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.27](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.27)
+- 최신: [librebox-v1.0.28](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.28)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.28](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.28) | 2026-12-09 | 안정성 — 다른 앱이 다시 시작·화면 켜 두기를 부를 수 없게, 연동 설정 값 검사 |
 | [1.0.27](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.27) | 2026-12-08 | '다른 앱으로 열기' 기능 없앰 |
 | [1.0.26](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.26) | 2026-12-08 | 뷰어 — 모서리 조명 조절 등 움직인 터치로 쪽이 넘어가지 않음 |
 | [1.0.25](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.25) | 2026-12-08 | OPDS 카탈로그에서 책 받기(설정 › OPDS, 서랍 'OPDS-이름') |
