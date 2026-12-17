@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.0.36](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.36)
+- 최신: [librebox-v1.0.37](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.37)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.0.37](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.37) | 2026-12-17 | 모음(즐겨찾기·읽을 책) |
 | [1.0.36](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.36) | 2026-12-15 | 앱 기능 변화 없음 — 빌드·서명 방식만 바꿈 |
 | [1.0.35](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.35) | 2026-12-10 | 조명 조절·잠자기에서 돌아올 때 상태 표시줄이 깜빡이지 않게 |
 | [1.0.34](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.0.34) | 2026-12-10 | 조명 조절·잠자기에서 돌아올 때 책을 다시 불러오지 않게 |
