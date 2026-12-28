@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.1.3](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.3)
+- 최신: [librebox-v1.1.4](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.4)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.1.4](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.4) | 2026-12-28 | 기기에 있던 책을 도서관 책으로 바꾸기, 아래 메뉴 단추에 외곽선 |
 | [1.1.3](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.3) | 2026-12-28 | 시리즈의 없는 책을 한 번에 받기, 이어읽기를 아래 메뉴 맨 왼쪽으로 |
 | [1.1.2](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.2) | 2026-12-28 | 이어읽기에 책 제목과 진행도, 도서관이 더 빨리 열리고 보기 편해짐, 안전한 이어받기 |
 | [1.1.1](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.1) | 2026-12-28 | 도서관에 접속되지 않던 문제 고침, 아래 메뉴에 이어읽기 |
