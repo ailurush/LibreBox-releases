@@ -4,11 +4,12 @@ LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공�
 
 ## LibreBox (이북리더 앱, Android)
 
-- 최신: [librebox-v1.1.17](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.17)
+- 최신: [librebox-v1.1.18](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.18)
 - 설치: Release의 APK를 이북리더 브라우저로 받아 설치합니다. 1.0.4부터는 앱 안 설정 › 앱 › 업데이트에서 받을 수 있습니다.
 
 | 버전 | 날짜 | 바뀐 것 |
 |---|---|---|
+| [1.1.18](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.18) | 2026-12-30 | 책을 옮기기 전 위치 기록 지키기, 켤 때 폴더 정리를 권하지 않음 |
 | [1.1.17](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.17) | 2026-12-30 | 뷰어·통계·FTP·파일 탐색기·안내를 새 모양으로 |
 | [1.1.16](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.16) | 2026-12-30 | 최근 읽은 책 5권 펼치기, 내 서재·더보기·설정을 새 모양으로 |
 | [1.1.15](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.15) | 2026-12-30 | 도서관 화면을 새로 다듬고, 분류를 한 화면에서 고름 |
