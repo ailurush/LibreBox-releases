@@ -2,6 +2,8 @@
 
 LibreBox(이북리더 앱) · LibreSync(PC) 배포 파일 — 코드는 비공개
 
+**[책 폴더를 예전처럼 되돌리는 방법](FOLDER_GUIDE.md)** — 1.1.0 업데이트 뒤 책 폴더가 바뀐 분께
+
 ## LibreBox (이북리더 앱, Android)
 
 - 최신: [librebox-v1.1.22](https://github.com/ailurush/LibreBox-releases/releases/tag/librebox-v1.1.22)
